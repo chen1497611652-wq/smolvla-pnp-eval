@@ -1,0 +1,28 @@
+dataset:
+  repo_id: datawhale_eai_pnp_language # Repository ID
+  root: ./omy_pnp_language # Your root for data file!
+policy:
+  type : smolvla
+  chunk_size: 50
+  n_action_steps: 50
+  pad_language_to: max_length
+  device: cuda
+
+save_checkpoint: true
+output_dir: ./ckpt/smolvla_datawhale_eai # Save directory
+batch_size: 1
+job_name : smolvla_datawhale_eai
+resume: false
+seed : 42
+num_workers: 0
+steps: 20000
+eval_freq: -1 # No evaluation
+log_freq: 50
+save_freq: 10_000
+use_policy_training_preset: true
+
+wandb:
+  enable: false
+  project: smolvla_datawhale_eai
+  entity: <your_wandb_entity>
+  disable_artifact: true

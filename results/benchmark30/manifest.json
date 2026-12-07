@@ -1,0 +1,136 @@
+{
+  "task": "Place the red mug on the plate.",
+  "seed_range": [
+    0,
+    29
+  ],
+  "archive": "Public copies use relative paths in configuration and evidence metadata. sha256 verifies the checked-in file; source_sha256 records the original archive digest. Historical batches do not contain per-run config or checkpoint hashes.",
+  "groups": {
+    "course": [
+      {
+        "file": "results/benchmark30/course/flip_a.jsonl",
+        "source_under_tutorial": "outputs/flip_a/smolvla_closed_loop/results.jsonl",
+        "sha256": "13bc9c658e4fec77a9e1aea9312adc605168ce56e13044ab9c0ef01ea776be48",
+        "source_sha256": "96d482f3ae0567143c8049daa13d531f9832b128b7209516b50732b1bbc96b47"
+      },
+      {
+        "file": "results/benchmark30/course/base_6.jsonl",
+        "source_under_tutorial": "outputs/base_6/smolvla_closed_loop/results.jsonl",
+        "sha256": "027c685c11d7615fa7a9c67e5cb2767a7f66b0dbf7631d7c1d1377d0ff118d59",
+        "source_sha256": "f77140713fa7a78e8dd87b5a0a022bc3dc1362a8cf498ae28b0125cd0d303bd9"
+      },
+      {
+        "file": "results/benchmark30/course/base_12.jsonl",
+        "source_under_tutorial": "outputs/base_12/smolvla_closed_loop/results.jsonl",
+        "sha256": "db4b0faa58123ac5e1120eb72613acb81b3acecb0058566496aa36a35be47fee",
+        "source_sha256": "b0b22cc9b86b53772e9ead0c7b66f4d7e244d2fe9f1f55f5dade6849d805be64"
+      },
+      {
+        "file": "results/benchmark30/course/base_18.jsonl",
+        "source_under_tutorial": "outputs/base_18/smolvla_closed_loop/results.jsonl",
+        "sha256": "ab1d7aeec152c00dcb99ea4f9b3937f0eeed1721121ad4e38418f51388f7680b",
+        "source_sha256": "f8771370027d7099374e720381dc7110835fd4a4267b4f8121b9603d0bb7c74f"
+      },
+      {
+        "file": "results/benchmark30/course/base_24.jsonl",
+        "source_under_tutorial": "outputs/base_24/smolvla_closed_loop/results.jsonl",
+        "sha256": "e8a453985c22fcd82f182cb8b3bd4e3fa4a79c1f8addc4919db171386d39a8be",
+        "source_sha256": "b29a4ee49be7ee6c0da1741095fa2f9eff010031496174bcbbba5957b9a96cd3"
+      }
+    ],
+    "finetuned": [
+      {
+        "file": "results/benchmark30/finetuned/ft_0.jsonl",
+        "source_under_tutorial": "outputs/ft_0/smolvla_closed_loop/results.jsonl",
+        "sha256": "d6a707280fd489686a61a93ca1be2523f0e9739be471d095d248ad1aca873cc0",
+        "source_sha256": "756b31bde4c8ab6157d42477147265494a5db422aabf93560be97afacc151293"
+      },
+      {
+        "file": "results/benchmark30/finetuned/ft_6.jsonl",
+        "source_under_tutorial": "outputs/ft_6/smolvla_closed_loop/results.jsonl",
+        "sha256": "ff2ac58fb0d79d4ea56c23feaea4eedaa0090f56d3ee059fb1b77910ece42465",
+        "source_sha256": "c1d1927dc93ffdb1d1743aaffce4a28c5077b4bc98d177b9bae2f5899cc05dd6"
+      },
+      {
+        "file": "results/benchmark30/finetuned/ft_12.jsonl",
+        "source_under_tutorial": "outputs/ft_12/smolvla_closed_loop/results.jsonl",
+        "sha256": "c77041285e5c11b9f00fb62e58ee348561e7d1d2aa4399d8d87e1baaaed9e98f",
+        "source_sha256": "ff92149e7a8accbf430c21bdeac66d40e26de49073d4a7faff303a0ae6ddd850"
+      },
+      {
+        "file": "results/benchmark30/finetuned/ft_18.jsonl",
+        "source_under_tutorial": "outputs/ft_18/smolvla_closed_loop/results.jsonl",
+        "sha256": "ee845cfc31793f3033e211c1d469183173fa6d0df791cb271b8baa46ea32e995",
+        "source_sha256": "72761ec4553ba5837e23dadb34e49b9863dfa0241979f4049e255f1322821f44"
+      },
+      {
+        "file": "results/benchmark30/finetuned/ft_24.jsonl",
+        "source_under_tutorial": "outputs/ft_24/smolvla_closed_loop/results.jsonl",
+        "sha256": "cc131ddf7d10b070d6644ec740648008f3b907a0386ae238a690419e56d5c460",
+        "source_sha256": "4d83692706c71996e5d26c3e6e7651ba3d87591bab9674958ca5565ee59a7f4f"
+      }
+    ]
+  },
+  "training_config_files": [
+    {
+      "file": "configs/archive/smolvla_omy.yaml",
+      "source_under_tutorial": "smolvla_omy.yaml",
+      "sha256": "a520772f3ccf7bc783c3e87e6e17ca987856f325896f873f83c15e0a866efc5c",
+      "source_sha256": "a520772f3ccf7bc783c3e87e6e17ca987856f325896f873f83c15e0a866efc5c"
+    },
+    {
+      "file": "configs/archive/train_config_020000.json",
+      "source_under_tutorial": "ckpt/smolvla_datawhale_eai/checkpoints/020000/pretrained_model/train_config.json",
+      "sha256": "0214fe321a01726ad51aef2f985c0c64bc8f4cf1040b91d9f04ee559fd8c3420",
+      "source_sha256": "0214fe321a01726ad51aef2f985c0c64bc8f4cf1040b91d9f04ee559fd8c3420"
+    },
+    {
+      "file": "configs/archive/training_step_020000.json",
+      "source_under_tutorial": "ckpt/smolvla_datawhale_eai/checkpoints/020000/training_state/training_step.json",
+      "sha256": "d03c5938134a38eab05d143c46553b3e9c930c077a426abbf1688ff4936fd3e5",
+      "source_sha256": "d03c5938134a38eab05d143c46553b3e9c930c077a426abbf1688ff4936fd3e5"
+    }
+  ],
+  "repeat_check_files": [
+    {
+      "file": "results/reproducibility/flip_b.jsonl",
+      "source_under_tutorial": "outputs/flip_b/smolvla_closed_loop/results.jsonl",
+      "sha256": "f174cd20c12b5957ec403d5bc10483baf420c98cf25534c31146cadbc8af3ab1",
+      "source_sha256": "d53ecb8b20aa0989139667e5152d084b73170a5fe6be5a156b8c883cfc99eeb7"
+    },
+    {
+      "file": "results/reproducibility/solo_a.jsonl",
+      "source_under_tutorial": "outputs/solo_a/smolvla_closed_loop/results.jsonl",
+      "sha256": "cf1f4b3c32a24c1187686f6d1dcc15b4d280c1a3cb0a846206ce883b79c79bd2",
+      "source_sha256": "c5c4b26006c507d8ea0d4880657fa3d6d83f5f74e80ea1c8ed6680eb08126617"
+    },
+    {
+      "file": "results/reproducibility/solo_b.jsonl",
+      "source_under_tutorial": "outputs/solo_b/smolvla_closed_loop/results.jsonl",
+      "sha256": "01e9016b4e1c112f9e84344a330f1686a00cca4ca8b15df7064fb0a164afd55c",
+      "source_sha256": "d2ed69ce40497457713adde0f04fd1244c5049159d94174456c9de2ce8de4546"
+    },
+    {
+      "file": "results/reproducibility/repro_a.jsonl",
+      "source_under_tutorial": "outputs/repro_a/smolvla_closed_loop/results.jsonl",
+      "sha256": "02ea15d97ffde02f7e2f28cd37e3617b691b2953249251d71509d0c0bd3e3209",
+      "source_sha256": "5490e9e0d48ec9a6bd33a1a47acc58a2fddee5532ef1650740f7074f390b3c2b"
+    },
+    {
+      "file": "results/reproducibility/repro_b.jsonl",
+      "source_under_tutorial": "outputs/repro_b/smolvla_closed_loop/results.jsonl",
+      "sha256": "3dfaab0562046e4a3e4975658b57fb3f9aa8200811b9d3b1bb5c50363b15235b",
+      "source_sha256": "16f6ced26d7eb0aa8be3c21b1d6c0dfe84abb741a426772eb0ad82d82976244d"
+    }
+  ],
+  "local_checkpoint_references": {
+    "course": {
+      "source_under_tutorial": "ckpt/every-embodied-smolvla/weights/model.safetensors",
+      "sha256": "abc335dbd4d4fdbfca8b188b22588b3d768747c9b4ee3051593a4a506c893e0d"
+    },
+    "finetuned": {
+      "source_under_tutorial": "ckpt/smolvla_datawhale_eai/checkpoints/020000/pretrained_model/model.safetensors",
+      "sha256": "27443c0f39a35a6fc7fe0151d485e8ded3170255fdac55fab6b683cc04b41967"
+    }
+  }
+}

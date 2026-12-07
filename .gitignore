@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 数据与权重（体积大，不该进版本库）
+data/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# 结果产物
+# 视频体积大, 不进版本库; JSONL 是证据, 要进
+*.mp4
+results/*.png
+# README 使用的 DAY20 结果图
+!results/smolvla_d15_seeds6-11_success_rate.png
+!results/smolvla_d15_seeds6-11_max_lift.png
+!results/smolvla_d15_seeds6-11_uprightness.png
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+# 本地评测与训练产物
+/runs/
+/ckpt/
+
+# Local credentials, datasets, and model artifacts
+.env
+.env.*
+*.pem
+*.key
+*.bin
+*.onnx
+*.gguf
+*.parquet
